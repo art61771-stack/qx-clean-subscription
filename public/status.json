@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-28T20:15:34.565412+00:00",
+  "updated_at": "2026-11-29T07:39:12.817936+00:00",
   "requested": 20,
   "selected": 0,
-  "candidates": 93,
+  "candidates": 94,
   "source_errors": 0,
   "candidate_protocols": {
-    "shadowsocks": 58,
-    "vmess": 35
+    "shadowsocks": 55,
+    "vmess": 39
   },
   "test_outcomes": {
-    "https_latency_or_status_rejected": 32,
-    "https_connection_failed": 35,
-    "risk_rejected": 11,
+    "https_latency_or_status_rejected": 41,
+    "https_connection_failed": 31,
+    "risk_rejected": 7,
     "server_dns_failed": 15
   },
   "latency_limit_ms": 200.0,
