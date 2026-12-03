@@ -1,22 +1,29 @@
 {
-  "updated_at": "2026-12-02T02:53:56.403805+00:00",
+  "updated_at": "2026-12-03T07:42:06.574269+00:00",
   "requested": 20,
-  "selected": 0,
-  "candidates": 96,
+  "selected": 1,
+  "candidates": 93,
   "source_errors": 0,
   "candidate_protocols": {
-    "shadowsocks": 56,
-    "vmess": 40
+    "shadowsocks": 62,
+    "vmess": 31
   },
   "test_outcomes": {
-    "https_latency_or_status_rejected": 36,
-    "https_connection_failed": 29,
-    "risk_rejected": 16,
+    "https_latency_or_status_rejected": 44,
+    "https_connection_failed": 24,
+    "risk_rejected": 9,
+    "passed": 1,
     "server_dns_failed": 15
   },
   "latency_limit_ms": 200.0,
   "risk_limit": 10,
   "measurement": "3 HTTPS total-time samples, all <= limit; median ranking",
   "screening": "proxycheck.io proxy=no and risk<=limit; unknown rejected",
-  "results": []
+  "results": [
+    {
+      "latency_ms": 64.7,
+      "max_latency_ms": 79.1,
+      "risk": 0.0
+    }
+  ]
 }
