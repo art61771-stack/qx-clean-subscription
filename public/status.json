@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:28:10.076784+00:00",
+  "updated_at": "2026-12-08T02:14:16.459627+00:00",
   "requested": 20,
   "selected": 0,
   "candidates": 78,
@@ -9,8 +9,9 @@
     "vmess": 25
   },
   "test_outcomes": {
-    "https_latency_or_status_rejected": 42,
-    "https_connection_failed": 21,
+    "https_latency_or_status_rejected": 44,
+    "https_connection_failed": 17,
+    "risk_rejected": 2,
     "server_dns_failed": 15
   },
   "latency_limit_ms": 200.0,
