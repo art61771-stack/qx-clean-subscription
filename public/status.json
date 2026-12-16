@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T08:40:22.219260+00:00",
+  "updated_at": "2026-12-16T21:11:27.927262+00:00",
   "requested": 20,
-  "selected": 17,
+  "selected": 1,
   "candidates": 95,
   "source_errors": 0,
   "candidate_protocols": {
@@ -9,11 +9,11 @@
     "vmess": 66
   },
   "test_outcomes": {
-    "https_latency_or_status_rejected": 40,
-    "https_connection_failed": 10,
-    "passed": 29,
+    "https_latency_or_status_rejected": 67,
+    "https_connection_failed": 11,
     "risk_rejected": 1,
-    "server_dns_failed": 15
+    "server_dns_failed": 15,
+    "passed": 1
   },
   "latency_limit_ms": 200.0,
   "risk_limit": 10,
@@ -21,88 +21,8 @@
   "screening": "proxycheck.io proxy=no and risk<=limit; unknown rejected",
   "results": [
     {
-      "latency_ms": 133.1,
-      "max_latency_ms": 153.7,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 134.0,
-      "max_latency_ms": 154.4,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 134.1,
-      "max_latency_ms": 161.4,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 135.1,
-      "max_latency_ms": 144.0,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 135.9,
-      "max_latency_ms": 147.8,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 136.4,
-      "max_latency_ms": 160.2,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 138.1,
-      "max_latency_ms": 151.4,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 138.1,
-      "max_latency_ms": 152.0,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 138.4,
-      "max_latency_ms": 150.4,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 138.6,
-      "max_latency_ms": 149.8,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 142.3,
-      "max_latency_ms": 155.5,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 143.5,
-      "max_latency_ms": 155.5,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 144.4,
-      "max_latency_ms": 153.9,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 144.5,
-      "max_latency_ms": 146.0,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 147.3,
-      "max_latency_ms": 148.6,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 151.9,
-      "max_latency_ms": 154.6,
-      "risk": 0.0
-    },
-    {
-      "latency_ms": 152.1,
-      "max_latency_ms": 157.0,
+      "latency_ms": 192.3,
+      "max_latency_ms": 199.9,
       "risk": 0.0
     }
   ]
