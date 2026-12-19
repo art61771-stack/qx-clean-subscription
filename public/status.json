@@ -1,18 +1,17 @@
 {
-  "updated_at": "2026-12-19T12:26:21.956661+00:00",
+  "updated_at": "2026-12-19T21:27:07.996678+00:00",
   "requested": 20,
-  "selected": 16,
+  "selected": 20,
   "candidates": 150,
   "source_errors": 0,
   "candidate_protocols": {
-    "vmess": 75,
-    "shadowsocks": 75
+    "vmess": 73,
+    "shadowsocks": 77
   },
   "test_outcomes": {
-    "https_latency_or_status_rejected": 120,
-    "passed": 18,
-    "risk_rejected": 11,
-    "https_connection_failed": 1
+    "https_latency_or_status_rejected": 110,
+    "risk_rejected": 14,
+    "passed": 26
   },
   "latency_limit_ms": 200.0,
   "risk_limit": 10,
@@ -20,83 +19,103 @@
   "screening": "proxycheck.io proxy=no and risk<=limit; unknown rejected",
   "results": [
     {
-      "latency_ms": 100.8,
-      "max_latency_ms": 105.0,
+      "latency_ms": 42.4,
+      "max_latency_ms": 144.7,
       "risk": 0.0
     },
     {
-      "latency_ms": 102.5,
-      "max_latency_ms": 103.2,
+      "latency_ms": 45.8,
+      "max_latency_ms": 49.0,
       "risk": 0.0
     },
     {
-      "latency_ms": 133.5,
-      "max_latency_ms": 149.3,
+      "latency_ms": 51.8,
+      "max_latency_ms": 62.5,
       "risk": 0.0
     },
     {
-      "latency_ms": 138.6,
-      "max_latency_ms": 142.1,
+      "latency_ms": 58.1,
+      "max_latency_ms": 70.7,
       "risk": 0.0
     },
     {
-      "latency_ms": 139.9,
-      "max_latency_ms": 147.3,
+      "latency_ms": 65.2,
+      "max_latency_ms": 70.1,
       "risk": 0.0
     },
     {
-      "latency_ms": 155.9,
-      "max_latency_ms": 160.5,
+      "latency_ms": 140.8,
+      "max_latency_ms": 140.9,
       "risk": 0.0
     },
     {
-      "latency_ms": 156.3,
-      "max_latency_ms": 162.3,
+      "latency_ms": 179.9,
+      "max_latency_ms": 192.9,
       "risk": 0.0
     },
     {
-      "latency_ms": 157.5,
-      "max_latency_ms": 162.2,
+      "latency_ms": 182.3,
+      "max_latency_ms": 192.2,
       "risk": 0.0
     },
     {
-      "latency_ms": 158.1,
-      "max_latency_ms": 159.9,
+      "latency_ms": 187.6,
+      "max_latency_ms": 197.8,
       "risk": 0.0
     },
     {
-      "latency_ms": 163.4,
-      "max_latency_ms": 164.8,
+      "latency_ms": 187.8,
+      "max_latency_ms": 195.6,
       "risk": 0.0
     },
     {
-      "latency_ms": 164.9,
-      "max_latency_ms": 165.3,
+      "latency_ms": 188.4,
+      "max_latency_ms": 195.9,
       "risk": 0.0
     },
     {
-      "latency_ms": 195.9,
-      "max_latency_ms": 198.7,
+      "latency_ms": 188.7,
+      "max_latency_ms": 192.3,
       "risk": 0.0
     },
     {
-      "latency_ms": 196.0,
-      "max_latency_ms": 196.1,
+      "latency_ms": 189.7,
+      "max_latency_ms": 193.0,
       "risk": 0.0
     },
     {
-      "latency_ms": 196.0,
-      "max_latency_ms": 196.1,
+      "latency_ms": 190.3,
+      "max_latency_ms": 193.1,
       "risk": 0.0
     },
     {
-      "latency_ms": 196.7,
-      "max_latency_ms": 197.0,
+      "latency_ms": 190.6,
+      "max_latency_ms": 197.8,
       "risk": 0.0
     },
     {
-      "latency_ms": 197.6,
-      "max_latency_ms": 198.4,
+      "latency_ms": 190.9,
+      "max_latency_ms": 192.4,
+      "risk": 0.0
+    },
+    {
+      "latency_ms": 193.0,
+      "max_latency_ms": 196.2,
+      "risk": 0.0
+    },
+    {
+      "latency_ms": 193.1,
+      "max_latency_ms": 197.2,
+      "risk": 0.0
+    },
+    {
+      "latency_ms": 193.2,
+      "max_latency_ms": 195.8,
+      "risk": 0.0
+    },
+    {
+      "latency_ms": 194.7,
+      "max_latency_ms": 197.3,
       "risk": 0.0
     }
   ]
