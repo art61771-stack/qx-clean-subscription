@@ -1,4 +1,4 @@
-# Updated 2026-12-18T22:08:04.507923+00:00; passed 9/20; GitHub runner measurements
+# Updated 2026-12-19T05:24:37.001463+00:00; passed 14/20; GitHub runner measurements
 # Source: Pawdroid / https://github.com/Pawdroid/Free-servers
 # Source: free-nodes / https://github.com/free-nodes/v2rayfree
 # Source: VV科技 public subscription / https://github.com/free18/v2ray
@@ -6,12 +6,17 @@
 # Source: General Kim / https://t.me/general_kim_free_vpn
 # Source: VV科技 / https://t.me/vvkj11
 # Source: 五叶 / https://t.me/hkaa0
-shadowsocks=176.126.194.27:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-01-107ms
-shadowsocks=176.126.192.18:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-02-111ms
-vmess=176.126.194.33:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-03-138ms
-vmess=176.126.194.6:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-04-140ms
-vmess=176.126.194.42:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-05-141ms
-vmess=176.126.194.15:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-06-143ms
-shadowsocks=173.232.182.36:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-07-149ms
-vmess=173.232.182.161:1270, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-08-192ms
-vmess=173.232.182.150:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-09-197ms
+shadowsocks=185.122.130.9:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-01-90ms
+shadowsocks=176.126.192.18:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-02-102ms
+shadowsocks=176.126.194.27:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-03-107ms
+shadowsocks=76.9.109.54:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-04-128ms
+vmess=176.126.194.33:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-05-138ms
+vmess=176.126.194.15:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-06-140ms
+vmess=176.126.194.42:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-07-143ms
+vmess=76.9.109.78:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-08-156ms
+vmess=76.9.109.69:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-09-156ms
+vmess=76.9.109.60:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-10-156ms
+vmess=76.9.109.17:1270, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-11-158ms
+shadowsocks=173.232.182.36:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-12-173ms
+shadowsocks=178.93.212.216:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-13-196ms
+shadowsocks=178.93.212.144:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-14-197ms
