@@ -1,4 +1,4 @@
-# Updated 2026-12-20T21:43:13.428781+00:00; passed 7/20; GitHub runner measurements
+# Updated 2026-12-21T05:50:31.822461+00:00; passed 0/20; GitHub runner measurements
 # Source: Pawdroid / https://github.com/Pawdroid/Free-servers
 # Source: free-nodes / https://github.com/free-nodes/v2rayfree
 # Source: VV科技 public subscription / https://github.com/free18/v2ray
@@ -6,10 +6,4 @@
 # Source: General Kim / https://t.me/general_kim_free_vpn
 # Source: VV科技 / https://t.me/vvkj11
 # Source: 五叶 / https://t.me/hkaa0
-vmess=178.93.212.233:1270, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-01-124ms
-vmess=178.93.212.96:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-02-129ms
-vmess=178.93.212.6:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-03-133ms
-vmess=173.232.182.168:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-04-146ms
-vmess=173.232.182.161:1270, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-05-148ms
-vmess=173.232.182.51:11371, password=5c040f1d-45db-43bd-8d46-e4950e433735, method=aes-128-gcm, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, tls-host=xmfhlpy.com, udp-relay=false, tag=Clean-06-157ms
-shadowsocks=76.9.109.63:19999, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, method=aes-256-gcm, udp-relay=false, tag=Clean-07-184ms
+
